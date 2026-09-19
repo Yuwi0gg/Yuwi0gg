@@ -64,7 +64,7 @@ I created a beautiful and interactive digital wedding card for my best friend's 
 - JavaScript For adding interactivity and animations to enhance the user experience.
 
 **Demo:**
-Experience the live digital wedding card [here](https://ryanwedsshainny.netlify.app)
+Experience the live digital wedding card [here]([https://ryanwedsshainny.netlify.app](https://natsuwed.netlify.app))
 
 **Code:**
 Explore the code in the repository [here](https://github.com/Yuwi0gg/Wedding)
