@@ -1,6 +1,6 @@
 # Yuwantha Rashmika
 
-**Software development & workflow automation**
+**Software developer · Python automation & web applications**
 
 <p>
   <a href="https://www.linkedin.com/in/yuwantha-rashmika/"><img src="https://skillicons.dev/icons?i=linkedin" height="36" width="36" alt="LinkedIn" title="LinkedIn"></a>
@@ -14,9 +14,16 @@
 
 [Portfolio](https://yuwi.netlify.app) · [Projects](#projects) · [GitHub activity](#github-activity) · [Achievements](https://github.com/Yuwi0gg?tab=achievements)
 
-I build web apps and Python tools for tasks I keep doing by hand. When I was looking for a vehicle in Sri Lanka, I got tired of reopening the same ads to check for price drops. I built MotorScout LK to send those updates to Telegram.
+I work in healthcare revenue cycle operations, where I investigate unpaid claims and follow up on denials. I build software that helps people track requests, spot changes and decide when to follow up.
 
-I also work in healthcare revenue cycle operations, where I follow up on unpaid claims and investigate denials. That experience shapes how I design software. I want people to see what changed, who needs to respond, and what to do next.
+**Explore my code** · [Run MediFind LK locally](https://github.com/Yuwi0gg/MedFindlk#local-demo) · [See how I built my portfolio](https://github.com/Yuwi0gg/Yuwi_Portfolio#explore-the-code)
+
+<details>
+<summary>Choose a résumé (PDF)</summary>
+
+[Software & IT](https://github.com/Yuwi0gg/Yuwi_Portfolio/blob/main/Yuwantha_Rashmika_Software_IT_Resume.pdf) · [Automation & RPA](https://github.com/Yuwi0gg/Yuwi_Portfolio/blob/main/Yuwantha_Rashmika_Automation_RPA_Resume.pdf) · [Business & Data](https://github.com/Yuwi0gg/Yuwi_Portfolio/blob/main/Yuwantha_Rashmika_Business_Data_Resume.pdf) · [General](https://github.com/Yuwi0gg/Yuwi_Portfolio/blob/main/Yuwantha_Rashmika_General.pdf)
+
+</details>
 
 ## Languages and tools
 
@@ -34,11 +41,11 @@ I built a mobile-friendly prototype so patients can send one medicine request to
 
 The demo uses fictional pharmacies and runs in the browser. An optional Supabase backend supports separate accounts for patients, pharmacies, and administrators.
 
-[Explore the code](https://github.com/Yuwi0gg/MedFindlk) · [View the MediFind LK demo dashboard](https://github.com/Yuwi0gg/Yuwi_Portfolio/blob/main/work/med.png)
+[Read the request logic](https://github.com/Yuwi0gg/MedFindlk/blob/main/app.js) · [Follow a sample request](https://github.com/Yuwi0gg/MedFindlk#sample-request) · [View the MediFind LK demo dashboard](https://github.com/Yuwi0gg/Yuwi_Portfolio/blob/main/work/med.png)
 
 ### MotorScout LK · Vehicle price alerts
 
-MotorScout saves asking prices in SQLite and checks listings against my preferred models and budget. I can set a minimum price drop and get a Telegram alert when a listing meets it.
+I built MotorScout because I kept reopening vehicle ads to check for price drops. It saves asking prices in SQLite and checks listings against my preferred models and budget. I can set a minimum price drop and get a Telegram alert when a listing meets it.
 
 [View MotorScout LK alert settings](https://github.com/Yuwi0gg/Yuwi_Portfolio/blob/main/work/scout.jpg)
 
@@ -69,7 +76,7 @@ I connected Discord to Stable Diffusion so I could generate images on my own RTX
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Yuwi0gg&amp;theme=tokyonight" width="49%" alt="Most used languages by repository">
 </p>
 
-[Public repositories](https://github.com/Yuwi0gg?tab=repositories) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3AYuwi0gg+is%3Amerged)
+[Public repositories](https://github.com/Yuwi0gg?tab=repositories) · [Profile change history](https://github.com/Yuwi0gg/Yuwi0gg/pulls?q=is%3Apr+author%3AYuwi0gg+is%3Amerged)
 
 ## Background
 
