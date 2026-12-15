@@ -19,6 +19,40 @@
 
 ## 💻 Projects
 
+### 🤖 FrameBot
+
+I built a Discord bot that turns text prompts into images on my RTX 2080. It runs Stable Diffusion locally using PyTorch.
+
+[View FrameBot screenshot](https://github.com/Yuwi0gg/Yuwi_Portfolio/blob/main/work/framebot.jpg)
+
+### 🚗 MotorScout LK
+
+MotorScout LK tracks vehicle listings in Sri Lanka and sends matching ads to Telegram. It stores price history in SQLite so I can see how asking prices change over time.
+
+[View MotorScout LK screenshot](https://github.com/Yuwi0gg/Yuwi_Portfolio/blob/main/work/scout.jpg)
+
+### 💊 MediFind LK
+
+This prototype lets patients ask several pharmacies about a medicine in one request and compare replies before travelling. It works with sample data or an optional Supabase backend.
+
+[Explore the MediFind LK code](https://github.com/Yuwi0gg/MedFindlk)
+
+### 🤝 VentureLink
+
+I built this prototype for Sri Lankan founders and investors. Founders can list their businesses, and investors can send proposals and discuss them directly with founders.
+
+[View VentureLink screenshot](https://github.com/Yuwi0gg/Yuwi_Portfolio/blob/main/work/venture.jpg)
+
+### 🚘 MotorFlow
+
+MotorFlow helps car dealers prepare listings, export vehicle photos and track follow-ups. Dealers review and publish each ad manually.
+
+[View MotorFlow screenshot with sample data](https://github.com/Yuwi0gg/Yuwi_Portfolio/blob/main/work/automation.jpg)
+
+[Explore my portfolio](https://yuwi.netlify.app) · [View portfolio source](https://github.com/Yuwi0gg/Yuwi_Portfolio)
+
+---
+
 ### 🥳 **Ask Out Project** 
 
 **Description:**
