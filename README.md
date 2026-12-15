@@ -65,7 +65,7 @@ I connected Discord to Stable Diffusion so I could generate images on my own RTX
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yuwi0gg&amp;theme=tokyonight" width="100%" alt="Contribution activity for Yuwi0gg">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yuwi0gg&amp;bg_color=1a1b27&amp;color=70a5fd&amp;line=bb9af7&amp;point=73daca&amp;area=true&amp;hide_border=true&amp;custom_title=Contributions%20in%20the%20last%2031%20days" width="100%" alt="Contribution activity for Yuwi0gg">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Yuwi0gg&amp;theme=tokyonight" width="49%" alt="GitHub contribution statistics">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Yuwi0gg&amp;theme=tokyonight" width="49%" alt="Most used languages by repository">
 </p>
