@@ -72,8 +72,14 @@ I connected Discord to Stable Diffusion so I could generate images on my own RTX
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Yuwi0gg&amp;theme=tokyonight" width="49%" alt="GitHub contribution statistics">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Yuwi0gg&amp;theme=tokyonight" width="49%" alt="Most used languages by repository">
+  <a href="https://github.com/Yuwi0gg?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="72" height="72" alt="Pull Shark" title="Pull Shark"></a>
+  <a href="https://github.com/Yuwi0gg?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="72" height="72" alt="YOLO" title="YOLO"></a>
+  <a href="https://github.com/Yuwi0gg?achievement=quickdraw&amp;tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="72" height="72" alt="Quickdraw" title="Quickdraw"></a>
+</p>
+
+<p align="center">
+  <a href="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Yuwi0gg&amp;theme=tokyonight"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Yuwi0gg&amp;theme=tokyonight" width="340" alt="GitHub contribution statistics"></a>
+  <a href="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Yuwi0gg&amp;theme=tokyonight"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Yuwi0gg&amp;theme=tokyonight" width="340" alt="Most used languages by repository"></a>
 </p>
 
 [Public repositories](https://github.com/Yuwi0gg?tab=repositories) · [Profile change history](https://github.com/Yuwi0gg/Yuwi0gg/pulls?q=is%3Apr+author%3AYuwi0gg+is%3Amerged)
