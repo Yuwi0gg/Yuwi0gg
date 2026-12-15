@@ -1,14 +1,16 @@
 # Yuwantha Rashmika
 
-**Software development & workflow automation** · 
+**Software development & workflow automation**
 
-[Portfolio](https://yuwi.netlify.app) · [LinkedIn](https://www.linkedin.com/in/yuwantha-rashmika/) · [Email me](mailto:yuwanthar@gmail.com)
+[Projects](#projects) · [Portfolio](https://yuwi.netlify.app) · [GitHub achievements](https://github.com/Yuwi0gg?tab=achievements) · [LinkedIn](https://www.linkedin.com/in/yuwantha-rashmika/) · [Email me](mailto:yuwanthar@gmail.com)
 
 I build web apps and Python tools for tasks I keep doing by hand. When I was looking for a vehicle in Sri Lanka, I got tired of reopening the same ads to check for price drops. I built MotorScout LK to send those updates to Telegram.
 
 I also work in healthcare revenue cycle operations, where I follow up on unpaid claims and investigate denials. That experience shapes how I design software. I want people to see what changed, who needs to respond, and what to do next.
 
 ## Projects
+
+[Pharmacy enquiries](#medifind-lk--pharmacy-enquiries) · [Vehicle alerts](#motorscout-lk--vehicle-price-alerts) · [Image generation](#framebot--local-image-generation) · [More work](#more-work)
 
 ### [MediFind LK](https://github.com/Yuwi0gg/MedFindlk) · Pharmacy enquiries
 
