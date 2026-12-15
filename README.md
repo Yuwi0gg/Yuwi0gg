@@ -16,13 +16,13 @@ I built a mobile-friendly prototype so patients can send one medicine request to
 
 The demo uses fictional pharmacies and runs in the browser. An optional Supabase backend supports separate accounts for patients, pharmacies, and administrators.
 
-[Explore the code](https://github.com/Yuwi0gg/MedFindlk) · [View the demo dashboard](https://github.com/Yuwi0gg/Yuwi_Portfolio/blob/main/work/med.png)
+[Explore the code](https://github.com/Yuwi0gg/MedFindlk) · [View the MediFind LK demo dashboard](https://github.com/Yuwi0gg/Yuwi_Portfolio/blob/main/work/med.png)
 
 ### MotorScout LK · Vehicle price alerts
 
 MotorScout saves asking prices in SQLite and checks listings against my preferred models and budget. I can set a minimum price drop and get a Telegram alert when a listing meets it.
 
-[View the alert settings](https://github.com/Yuwi0gg/Yuwi_Portfolio/blob/main/work/scout.jpg)
+[View MotorScout LK alert settings](https://github.com/Yuwi0gg/Yuwi_Portfolio/blob/main/work/scout.jpg)
 
 ### FrameBot · Local image generation
 
@@ -32,15 +32,15 @@ I connected Discord to Stable Diffusion so I could generate images on my own RTX
 
 ### More work
 
-- **VentureLink** · A prototype where Sri Lankan founders list their businesses and investors can send proposals and discuss them directly. [View screenshot](https://github.com/Yuwi0gg/Yuwi_Portfolio/blob/main/work/venture.jpg)
-- **MotorFlow** · A dashboard for car dealers to prepare ad copy, export photos, and track follow-ups. Dealers publish the ads manually. [View demo screenshot](https://github.com/Yuwi0gg/Yuwi_Portfolio/blob/main/work/automation.jpg)
+- **VentureLink** · A prototype where Sri Lankan founders list their businesses and investors can send proposals and discuss them directly. [View VentureLink screenshot](https://github.com/Yuwi0gg/Yuwi_Portfolio/blob/main/work/venture.jpg)
+- **MotorFlow** · A dashboard for car dealers to prepare ad copy, export photos, and track follow-ups. Dealers publish the ads manually. [View MotorFlow demo screenshot](https://github.com/Yuwi0gg/Yuwi_Portfolio/blob/main/work/automation.jpg)
 - **[Personal portfolio](https://yuwi.netlify.app)** · I built the interactive signature, project reel, and reduced-motion support with HTML, CSS, and vanilla JavaScript. [View source](https://github.com/Yuwi0gg/Yuwi_Portfolio)
 
 <details>
 <summary>Earlier web projects</summary>
 
-- **Digital Wedding Card** · A responsive invitation I built for a friend's wedding. [Demo](https://natsuwed.netlify.app) · [Code](https://github.com/Yuwi0gg/Wedding)
-- **Ask Out** · A playful JavaScript experiment where the Yes button grows as the pointer approaches No. [Demo](https://askyourpartner.netlify.app) · [Code](https://github.com/Yuwi0gg/Ask-Out-by-TheFlakka)
+- **Digital Wedding Card** · A responsive invitation I built for a friend's wedding. [Wedding demo](https://natsuwed.netlify.app) · [Wedding source](https://github.com/Yuwi0gg/Wedding)
+- **Ask Out** · A playful JavaScript experiment where the Yes button grows as the pointer approaches No. [Ask Out demo](https://askyourpartner.netlify.app) · [Ask Out source](https://github.com/Yuwi0gg/Ask-Out-by-TheFlakka)
 
 </details>
 
