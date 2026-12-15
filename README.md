@@ -1,6 +1,6 @@
 # Yuwantha Rashmika
 
-**Software development & workflow automation** · Colombo, Sri Lanka
+**Software development & workflow automation** · 
 
 [Portfolio](https://yuwi.netlify.app) · [LinkedIn](https://www.linkedin.com/in/yuwantha-rashmika/) · [Email me](mailto:yuwanthar@gmail.com)
 
