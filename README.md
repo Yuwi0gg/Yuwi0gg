@@ -2,11 +2,27 @@
 
 **Software development & workflow automation**
 
-[Projects](#projects) · [Portfolio](https://yuwi.netlify.app) · [GitHub achievements](https://github.com/Yuwi0gg?tab=achievements) · [LinkedIn](https://www.linkedin.com/in/yuwantha-rashmika/) · [Email me](mailto:yuwanthar@gmail.com)
+<p>
+  <a href="https://www.linkedin.com/in/yuwantha-rashmika/"><img src="https://skillicons.dev/icons?i=linkedin" height="36" width="36" alt="LinkedIn" title="LinkedIn"></a>
+  &nbsp;
+  <a href="mailto:yuwanthar@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="36" width="36" alt="Email" title="Email"></a>
+  &nbsp;
+  <a href="https://instagram.com/yuwi.gg"><img src="https://skillicons.dev/icons?i=instagram" height="36" width="36" alt="Instagram" title="Instagram"></a>
+  &nbsp;
+  <a href="https://www.facebook.com/yuwantha"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/facebook/facebook-original.svg" height="36" width="36" alt="Facebook" title="Facebook"></a>
+</p>
+
+[Portfolio](https://yuwi.netlify.app) · [Projects](#projects) · [GitHub activity](#github-activity) · [Achievements](https://github.com/Yuwi0gg?tab=achievements)
 
 I build web apps and Python tools for tasks I keep doing by hand. When I was looking for a vehicle in Sri Lanka, I got tired of reopening the same ads to check for price drops. I built MotorScout LK to send those updates to Telegram.
 
 I also work in healthcare revenue cycle operations, where I follow up on unpaid claims and investigate denials. That experience shapes how I design software. I want people to see what changed, who needs to respond, and what to do next.
+
+## Languages and tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,sqlite,supabase,pytorch,git,github,vscode&amp;perline=6" width="326" alt="Python, JavaScript, HTML, CSS, React, SQLite, Supabase, PyTorch, Git, GitHub and VS Code">
+</p>
 
 ## Projects
 
@@ -46,13 +62,19 @@ I connected Discord to Stable Diffusion so I could generate images on my own RTX
 
 </details>
 
+## GitHub activity
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yuwi0gg&amp;theme=tokyonight" width="100%" alt="Contribution activity for Yuwi0gg">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Yuwi0gg&amp;theme=tokyonight" width="49%" alt="GitHub contribution statistics">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Yuwi0gg&amp;theme=tokyonight" width="49%" alt="Most used languages by repository">
+</p>
+
+[Public repositories](https://github.com/Yuwi0gg?tab=repositories) · [Merged pull requests](https://github.com/pulls?q=is%3Apr+author%3AYuwi0gg+is%3Amerged)
+
 ## Background
 
 I earned a bachelor's degree in Software Engineering from Sichuan University and a master's degree in Information Technology Applied in Aviation at Politehnica University of Bucharest. My thesis explored how digital tools change airport operations and the passenger experience.
-
-**Languages and tools**
-
-`Python` `JavaScript` `HTML` `CSS` `SQL` `SQLite` `Supabase` `PyTorch` `Git`
 
 ## Get in touch
 
