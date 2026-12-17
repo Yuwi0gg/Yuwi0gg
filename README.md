@@ -12,7 +12,7 @@
   <a href="https://www.facebook.com/yuwantha"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/facebook/facebook-original.svg" height="36" width="36" alt="Facebook" title="Facebook"></a>
 </p>
 
-[Portfolio](https://yuwi.netlify.app) · [Projects](#projects) · [GitHub activity](#github-activity) · [Achievements](https://github.com/Yuwi0gg?tab=achievements)
+[Portfolio](https://yuwiportfolio.vercel.app/) · [Projects](#projects) · [GitHub activity](#github-activity) · [Achievements](https://github.com/Yuwi0gg?tab=achievements)
 
 I work in healthcare revenue cycle operations, where I investigate unpaid claims and follow up on denials. I build software that helps people track requests, spot changes and decide when to follow up.
 
@@ -59,7 +59,7 @@ I connected Discord to Stable Diffusion so I could generate images on my own RTX
 
 - **VentureLink** · A prototype where Sri Lankan founders list their businesses and investors can send proposals and discuss them directly. [View VentureLink screenshot](https://github.com/Yuwi0gg/Yuwi_Portfolio/blob/main/work/venture.jpg)
 - **MotorFlow** · A dashboard for car dealers to prepare ad copy, export photos, and track follow-ups. Dealers publish the ads manually. [View MotorFlow demo screenshot](https://github.com/Yuwi0gg/Yuwi_Portfolio/blob/main/work/automation.jpg)
-- **[Personal portfolio](https://yuwi.netlify.app)** · I built the interactive signature, project reel, and reduced-motion support with HTML, CSS, and vanilla JavaScript. [View source](https://github.com/Yuwi0gg/Yuwi_Portfolio)
+- **[Personal portfolio](https://yuwiportfolio.vercel.app/)** · I built the interactive signature, project reel, and reduced-motion support with HTML, CSS, and vanilla JavaScript. [View source](https://github.com/Yuwi0gg/Yuwi_Portfolio)
 
 <details>
 <summary>Earlier web projects</summary>
